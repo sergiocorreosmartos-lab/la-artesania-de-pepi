@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "la-artesania-de-pepi",
+  "compatibility_date": "2027-01-01",
+  "pages_build_output_dir": "./public",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "la-artesania-de-pepi-db",
+      "database_id": "9f1d1720-9bc6-47e6-bab1-9d472ccf5d56",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
