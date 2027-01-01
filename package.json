@@ -1,0 +1,12 @@
+{
+  "name": "la-artesania-de-pepi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "La artesanía de Pepi — Bolillos, macramé, bordados, costura, pintura, reciclaje, recetas de la tierra y poemas por Josefa Fernández Hidalgo.",
+  "scripts": {
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy",
+    "db:migrate:local": "npx wrangler d1 migrations apply la-artesania-de-pepi-db --local",
+    "db:migrate:remote": "npx wrangler d1 migrations apply la-artesania-de-pepi-db --remote"
+  }
+}

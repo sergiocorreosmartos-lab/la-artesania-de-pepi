@@ -1,0 +1,471 @@
+{
+  "sitio": {
+    "nombre": "La artesanía de Pepi",
+    "autora": "Josefa Fernández Hidalgo",
+    "lema": "«Y la ilusión nunca pierdas»",
+    "deseo": "«Que en vuestro Nuevo Año se cumplan vuestros sueños»",
+    "actualizado": "Enero 2027"
+  },
+  "categorias": [
+    {
+      "id": "bolillos",
+      "nombre": "Bolillos",
+      "subtitulo": "Encaje de bolillos, ganchillo y labores de hilo",
+      "icono": "🧵"
+    },
+    {
+      "id": "macrame",
+      "nombre": "Macramé",
+      "subtitulo": "Nudos artesanales, alas y decoración tejida",
+      "icono": "🪢"
+    },
+    {
+      "id": "bordados",
+      "nombre": "Bordados",
+      "subtitulo": "Punto de cruz, cuadros bordados y filigranas",
+      "icono": "🪡"
+    },
+    {
+      "id": "costura",
+      "nombre": "Costura",
+      "subtitulo": "Manteles, prendas y costura hecha con mimo",
+      "icono": "✂️"
+    },
+    {
+      "id": "pintura",
+      "nombre": "Pintura",
+      "subtitulo": "Cuadros florales, relieve y creaciones artísticas",
+      "icono": "🎨"
+    },
+    {
+      "id": "reciclaje",
+      "nombre": "Reciclaje",
+      "subtitulo": "Segunda vida creativa para objetos cotidianos",
+      "icono": "♻️"
+    },
+    {
+      "id": "recetas",
+      "nombre": "Recetas de la tierra",
+      "subtitulo": "Cocina casera, dulces y sabores de siempre",
+      "icono": "🍲"
+    },
+    {
+      "id": "poemas",
+      "nombre": "Poemas",
+      "subtitulo": "Versos, postales y lecturas en voz alta",
+      "icono": "✍️"
+    }
+  ],
+  "obras": [
+    {
+      "id": "foto-belen-ganchillo",
+      "tipo": "foto",
+      "titulo": "Mi belén de ganchillo",
+      "categoria": "bolillos",
+      "descripcion": "Nacimiento completo tejido a mano en ganchillo con María, San José, el Niño Jesús, el ángel y pequeños animalitos.",
+      "fecha": "21 dic 2026",
+      "imagen": "media/fotos/belen-ganchillo.jpg",
+      "destacada": true
+    },
+    {
+      "id": "foto-ojitos-chal",
+      "tipo": "foto",
+      "titulo": "Ojitos con su chal de ganchillo",
+      "categoria": "bolillos",
+      "descripcion": "La entrañable figurita Ojitos luciendo un delicado chal blanco de encaje y ganchillo con borlas hecho a mano.",
+      "fecha": "21 dic 2026",
+      "imagen": "media/fotos/ojitos-chal.jpg",
+      "destacada": true
+    },
+    {
+      "id": "foto-tres-felicitaciones",
+      "tipo": "foto",
+      "titulo": "Tríptico de felicitaciones navideñas",
+      "categoria": "bolillos",
+      "descripcion": "Recopilación navideña con el cuadro firmado «Pepi», el belén de ganchillo y el cartel ilustrado «The Lace Nativity».",
+      "fecha": "21 dic 2026",
+      "imagen": "media/fotos/tres-felicitaciones.jpg",
+      "destacada": false
+    },
+    {
+      "id": "foto-angel-macrame",
+      "tipo": "foto",
+      "titulo": "El ángel de macramé",
+      "categoria": "macrame",
+      "descripcion": "Ángel artesanal elaborado en macramé con alas blancas tejidas, vestido rosa empolvado y un corazón de abalorios.",
+      "fecha": "21 dic 2026",
+      "imagen": "media/fotos/angel-macrame.jpg",
+      "destacada": true
+    },
+    {
+      "id": "foto-reloj-bordado",
+      "tipo": "foto",
+      "titulo": "El reloj de ganchillo y punto de cruz",
+      "categoria": "bordados",
+      "descripcion": "Reloj de pared trabajado primero en ganchillo y después bordado con detalles florales, números azules y abalorios, enmarcado en dorado.",
+      "fecha": "23 dic 2026",
+      "imagen": "media/fotos/reloj-bordado.jpg",
+      "destacada": true
+    },
+    {
+      "id": "foto-patio-andaluz",
+      "tipo": "foto",
+      "titulo": "El patio y su Virgen enmarcada",
+      "categoria": "bordados",
+      "descripcion": "Rincón andaluz lleno de plantas y azulejos presidido por la Virgen enmarcada en forja y pequeños cuadros florales.",
+      "fecha": "21 dic 2026",
+      "imagen": "media/fotos/patio-andaluz.jpg",
+      "destacada": false
+    },
+    {
+      "id": "foto-cuadro-pepi",
+      "tipo": "foto",
+      "titulo": "Mi cuadro floral firmado «Pepi»",
+      "categoria": "pintura",
+      "descripcion": "Obra pictórica con flores en relieve, abalorios y color vibrante firmada por Pepi, convertida también en postal navideña.",
+      "fecha": "21 dic 2026",
+      "imagen": "media/fotos/cuadro-pepi.jpg",
+      "destacada": true
+    },
+    {
+      "id": "foto-el-belen",
+      "tipo": "foto",
+      "titulo": "El belén navideño",
+      "categoria": "pintura",
+      "descripcion": "Montaje navideño tradicional del belén de casa, con sus figuras sobre tela celeste bordada y guirnaldas doradas.",
+      "fecha": "21 dic 2026",
+      "imagen": "media/fotos/el-belen.jpg",
+      "destacada": false
+    },
+    {
+      "id": "video-belen-ganchillo",
+      "tipo": "video",
+      "titulo": "Felicitación: Mi belén de ganchillo",
+      "categoria": "bolillos",
+      "descripcion": "Vídeo navideño dedicado al belén de ganchillo tejido a mano por Pepi.",
+      "fecha": "21 dic 2026",
+      "video": "media/videos/belen-ganchillo.mp4",
+      "imagen": "media/videos/posters/belen-ganchillo.jpg",
+      "destacada": true
+    },
+    {
+      "id": "video-cartel-navidad",
+      "tipo": "video",
+      "titulo": "Felicitación: El cartel de encaje",
+      "categoria": "bolillos",
+      "descripcion": "Animación del cartel «The Lace Nativity» inspirado en las figuras de ganchillo de Pepi.",
+      "fecha": "21 dic 2026",
+      "video": "media/videos/cartel-navidad.mp4",
+      "imagen": "media/videos/posters/cartel-navidad.jpg",
+      "destacada": false
+    },
+    {
+      "id": "video-ojitos",
+      "tipo": "video",
+      "titulo": "Ojitos cobra vida",
+      "categoria": "bolillos",
+      "descripcion": "Pequeño vídeo animado con Ojitos y su chal blanco de ganchillo sobre el mantel de flores.",
+      "fecha": "21 dic 2026",
+      "video": "media/videos/ojitos.mp4",
+      "imagen": "media/videos/posters/ojitos.jpg",
+      "destacada": false
+    },
+    {
+      "id": "video-angel",
+      "tipo": "video",
+      "titulo": "El ángel de macramé en movimiento",
+      "categoria": "macrame",
+      "descripcion": "El ángel de macramé con alas blancas y corazón brillante animado en vídeo.",
+      "fecha": "21 dic 2026",
+      "video": "media/videos/angel.mp4",
+      "imagen": "media/videos/posters/angel.jpg",
+      "destacada": false
+    },
+    {
+      "id": "video-reloj",
+      "tipo": "video",
+      "titulo": "El reloj bordado: agujas en movimiento",
+      "categoria": "bordados",
+      "descripcion": "El reloj de ganchillo y punto de cruz con sus agujas girando suavemente.",
+      "fecha": "23 dic 2026",
+      "video": "media/videos/reloj.mp4",
+      "imagen": "media/videos/posters/reloj.jpg",
+      "destacada": true
+    },
+    {
+      "id": "video-patio",
+      "tipo": "video",
+      "titulo": "Un paseo por el patio",
+      "categoria": "bordados",
+      "descripcion": "Vídeo del patio andaluz con su Virgen y sus cuadros florales.",
+      "fecha": "21 dic 2026",
+      "video": "media/videos/patio.mp4",
+      "imagen": "media/videos/posters/patio.jpg",
+      "destacada": false
+    },
+    {
+      "id": "video-cuadro-pepi",
+      "tipo": "video",
+      "titulo": "Mi cuadro firmado «Pepi» animado",
+      "categoria": "pintura",
+      "descripcion": "Las flores y colores del cuadro de Pepi cobran vida en este vídeo.",
+      "fecha": "21 dic 2026",
+      "video": "media/videos/cuadro-pepi.mp4",
+      "imagen": "media/videos/posters/cuadro-pepi.jpg",
+      "destacada": true
+    },
+    {
+      "id": "video-belen",
+      "tipo": "video",
+      "titulo": "Felicitación del belén",
+      "categoria": "pintura",
+      "descripcion": "Vídeo felicitación del belén navideño de la casa.",
+      "fecha": "21 dic 2026",
+      "video": "media/videos/belen.mp4",
+      "imagen": "media/videos/posters/belen.jpg",
+      "destacada": false
+    },
+    {
+      "id": "poema-postal-ilusion",
+      "tipo": "poema",
+      "titulo": "Postal: «La ilusión que no se pierda»",
+      "categoria": "poemas",
+      "descripcion": "Poema original de Josefa Fernández Hidalgo acompañado de las flores de su cuadro y audio leído en voz alta.",
+      "fecha": "21 dic 2026",
+      "imagen": "media/poema/postal-la-ilusion.jpg",
+      "audio": "media/poema/la-ilusion-que-no-se-pierda.mp3",
+      "destacada": true
+    },
+    {
+      "id": "tarot-cuatro-cartas",
+      "tipo": "foto",
+      "titulo": "Las cuatro cartas de tarot de Pepi",
+      "categoria": "pintura",
+      "descripcion": "Cuatro cartas ilustradas creadas a partir de su cuadro firmado «Pepi» con su deseo de Año Nuevo: «Que en vuestro Nuevo Año se cumplan vuestros sueños».",
+      "fecha": "30 dic 2026",
+      "imagen": "media/tarot/cuatro-cartas-deseo.jpg",
+      "destacada": true
+    },
+    {
+      "id": "virgen-bordada-ep1",
+      "tipo": "foto",
+      "titulo": "La Virgen bordada (serie ilustrada)",
+      "categoria": "bordados",
+      "descripcion": "Cuadro bordado de la Virgen con el Niño convertido en una serie de 6 episodios y felicitaciones de Año Nuevo.",
+      "fecha": "30 dic 2026",
+      "imagen": "media/series/virgen-bordada/ep-01.jpg",
+      "destacada": true
+    },
+    {
+      "id": "nana-macrame",
+      "tipo": "foto",
+      "titulo": "Nana de macramé",
+      "categoria": "macrame",
+      "descripcion": "Ilustración dedicada al macramé dentro de la serie «La Virgen bordada».",
+      "fecha": "30 dic 2026",
+      "imagen": "media/series/virgen-bordada/ep-04.jpg",
+      "destacada": false
+    }
+  ],
+  "poemas": [
+    {
+      "id": "poema-la-ilusion",
+      "titulo": "La ilusión que no se pierda",
+      "autora": "Josefa Fernández Hidalgo",
+      "fecha": "21 de diciembre de 2026",
+      "texto": "La ilusión que no se pierda\n\nQué deseos\nAtesoras?\nCuál difícil meta persigues?\nCuántos sueños\nEstán escritos,\nEn tu inmenso corazón,\nEn sus obscuros\nResquicios\n\nQuizás  en el Nuevo Año,\nVeas algún  anhelo cumplido.\nPosibles ventanas abiertas,\nQue te allanen\nTu camino.\nPálidos rayos de luz,\nEn los intentos fallidos.\nDesalientos y esperanzas\nEn los proyectos emprendidos.\n\nPero, aunque\nNo consigas todas Tus metas,\nFracases en algún proyecto\nO varios sueños no logres,\nManten la fe en la vida,\nLa esperanza en el futuro,\nSueña con nuevas ilusiones,\nConserva tu fortaleza,\nDisfruta el amor de los tuyos\nY la ilusión nunca pierdas.\n\nJosefa  Fernández Hidalgo\nDiciembre 2026",
+      "audio": "media/poema/la-ilusion-que-no-se-pierda.mp3",
+      "postal": "media/poema/postal-la-ilusion.jpg"
+    }
+  ],
+  "series": [
+    {
+      "id": "ojitos-nochebuena",
+      "titulo": "Ojitos y el velo de Nochebuena",
+      "subtitulo": "Serie ilustrada · 5 episodios · 24 dic 2026",
+      "categoria": "bolillos",
+      "descripcion": "Cinco escenas mágicas protagonizadas por Ojitos y su delicado velo de encaje en una noche de Navidad.",
+      "episodios": [
+        {
+          "numero": 1,
+          "titulo": "Episodio 1 · La estrella en el velo",
+          "imagen": "media/series/ojitos-nochebuena/ep-01.jpg"
+        },
+        {
+          "numero": 2,
+          "titulo": "Episodio 2 · Claveles bajo la nieve",
+          "imagen": "media/series/ojitos-nochebuena/ep-02.jpg"
+        },
+        {
+          "numero": 3,
+          "titulo": "Episodio 3 · Un clavel para el Niño",
+          "imagen": "media/series/ojitos-nochebuena/ep-03.jpg"
+        },
+        {
+          "numero": 4,
+          "titulo": "Episodio 4 · Villancico junto al reloj",
+          "imagen": "media/series/ojitos-nochebuena/ep-04.jpg"
+        },
+        {
+          "numero": 5,
+          "titulo": "Episodio 5 · Las doce en punto",
+          "imagen": "media/series/ojitos-nochebuena/ep-05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ojitos-mantel",
+      "titulo": "Ojitos y el mantel de flores",
+      "subtitulo": "Serie ilustrada · 5 episodios · 26 dic 2026",
+      "categoria": "bolillos",
+      "descripcion": "Nueva aventura de Ojitos entre flores, alas de ganchillo y meriendas al atardecer.",
+      "episodios": [
+        {
+          "numero": 1,
+          "titulo": "Episodio 1 · Pétalos en el salón",
+          "imagen": "media/series/ojitos-mantel/ep-01.jpg"
+        },
+        {
+          "numero": 2,
+          "titulo": "Episodio 2 · Alas de ganchillo",
+          "imagen": "media/series/ojitos-mantel/ep-02.jpg"
+        },
+        {
+          "numero": 3,
+          "titulo": "Episodio 3 · Dos alas rosas",
+          "imagen": "media/series/ojitos-mantel/ep-03.jpg"
+        },
+        {
+          "numero": 4,
+          "titulo": "Episodio 4 · La hora de las flores",
+          "imagen": "media/series/ojitos-mantel/ep-04.jpg"
+        },
+        {
+          "numero": 5,
+          "titulo": "Episodio 5 · Té al atardecer",
+          "imagen": "media/series/ojitos-mantel/ep-05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "virgen-bordada",
+      "titulo": "La Virgen bordada",
+      "subtitulo": "Serie ilustrada · 6 episodios + Felicitaciones de Año Nuevo · 30 dic 2026",
+      "categoria": "bordados",
+      "descripcion": "Seis tiernos episodios nacidos del cuadro bordado de la Virgen con el Niño, disponibles también en versión postal de Año Nuevo.",
+      "tieneVersionAnoNuevo": true,
+      "episodios": [
+        {
+          "numero": 1,
+          "titulo": "Episodio 1 · El bordado cobra vida",
+          "imagen": "media/series/virgen-bordada/ep-01.jpg",
+          "imagenAnoNuevo": "media/series/virgen-ano-nuevo/ep-01.jpg"
+        },
+        {
+          "numero": 2,
+          "titulo": "Episodio 2 · Rosas que brillan",
+          "imagen": "media/series/virgen-bordada/ep-02.jpg",
+          "imagenAnoNuevo": "media/series/virgen-ano-nuevo/ep-02.jpg"
+        },
+        {
+          "numero": 3,
+          "titulo": "Episodio 3 · Un clavel para el Niño",
+          "imagen": "media/series/virgen-bordada/ep-03.jpg",
+          "imagenAnoNuevo": "media/series/virgen-ano-nuevo/ep-03.jpg"
+        },
+        {
+          "numero": 4,
+          "titulo": "Episodio 4 · Nana de macramé",
+          "imagen": "media/series/virgen-bordada/ep-04.jpg",
+          "imagenAnoNuevo": "media/series/virgen-ano-nuevo/ep-04.jpg"
+        },
+        {
+          "numero": 5,
+          "titulo": "Episodio 5 · Dormidas junto al cuadro",
+          "imagen": "media/series/virgen-bordada/ep-05.jpg",
+          "imagenAnoNuevo": "media/series/virgen-ano-nuevo/ep-05.jpg"
+        },
+        {
+          "numero": 6,
+          "titulo": "Episodio 6 · Chocolate con churros",
+          "imagen": "media/series/virgen-bordada/ep-06.jpg",
+          "imagenAnoNuevo": "media/series/virgen-ano-nuevo/ep-06.jpg"
+        }
+      ]
+    }
+  ],
+  "tarot": {
+    "titulo": "Las cuatro cartas de tarot de Pepi",
+    "deseo": "Que en vuestro Nuevo Año se cumplan vuestros sueños",
+    "laminaCompleta": "media/tarot/cuatro-cartas-deseo.jpg",
+    "cartas": [
+      {
+        "id": "tarot-01-flor-ilusion",
+        "titulo": "La Flor de la Ilusión",
+        "descripcion": "Inspirada directamente en el retrato floral de Pepi: un canto a mantener viva la creatividad y la ilusión cada día.",
+        "imagen": "media/tarot/01-flor-ilusion.jpg"
+      },
+      {
+        "id": "tarot-02-ano-que-viene",
+        "titulo": "El Año que Viene",
+        "descripcion": "Mirada luminosa hacia el horizonte del Nuevo Año, entre uvas doradas, luz de amanecer y nuevos caminos abiertos.",
+        "imagen": "media/tarot/02-ano-que-viene.jpg"
+      },
+      {
+        "id": "tarot-03-la-familia",
+        "titulo": "La Familia",
+        "descripcion": "Calidez del hogar, velas encendidas, recuerdos enmarcados y el amor compartido con los tuyos.",
+        "imagen": "media/tarot/03-la-familia.jpg"
+      },
+      {
+        "id": "tarot-04-el-patio",
+        "titulo": "El Patio",
+        "descripcion": "Claveles rojos, regadera, azulejos y la Virgen en el patio andaluz: raíces, calma y belleza cotidiana.",
+        "imagen": "media/tarot/04-el-patio.jpg"
+      }
+    ]
+  },
+  "colorear": [
+    {
+      "id": "colorear-01-figurita-chal",
+      "titulo": "La figurita con su chal",
+      "imagen": "media/colorear/01-figurita-chal.png"
+    },
+    {
+      "id": "colorear-02-patio-claveles",
+      "titulo": "En el patio con claveles",
+      "imagen": "media/colorear/02-patio-claveles.png"
+    },
+    {
+      "id": "colorear-03-flores-cuadro",
+      "titulo": "Entre las flores de mi cuadro",
+      "imagen": "media/colorear/03-flores-cuadro.png"
+    },
+    {
+      "id": "colorear-04-con-ojitos",
+      "titulo": "Con Ojitos",
+      "imagen": "media/colorear/04-con-ojitos.png"
+    },
+    {
+      "id": "colorear-05-con-el-angel",
+      "titulo": "Con el ángel de macramé",
+      "imagen": "media/colorear/05-con-el-angel.png"
+    },
+    {
+      "id": "colorear-06-tejiendo",
+      "titulo": "Tejiendo con ovillos",
+      "imagen": "media/colorear/06-tejiendo.png"
+    },
+    {
+      "id": "colorear-07-regando-claveles",
+      "titulo": "Regando los claveles",
+      "imagen": "media/colorear/07-regando-claveles.png"
+    },
+    {
+      "id": "colorear-08-reloj-bordado",
+      "titulo": "El reloj de ganchillo bordado",
+      "imagen": "media/colorear/08-reloj-bordado.png"
+    }
+  ],
+  "recetas": []
+}

@@ -1,0 +1,10 @@
+{
+  "name": "La artesanía de Pepi",
+  "short_name": "Artesanía Pepi",
+  "description": "Bolillos, macramé, bordados, costura, pintura, reciclaje, recetas de la tierra y poemas por Josefa Fernández Hidalgo.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FAF4E8",
+  "theme_color": "#8C232A",
+  "lang": "es"
+}
