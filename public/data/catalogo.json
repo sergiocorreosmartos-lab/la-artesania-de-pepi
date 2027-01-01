@@ -467,5 +467,107 @@
       "imagen": "media/colorear/08-reloj-bordado.png"
     }
   ],
-  "recetas": []
+  "recetas": [],
+  "album": [
+    {
+      "id": "album-vid-pintando-pepi",
+      "tipo": "video",
+      "titulo": "Pepi pintando figuritas con su nieto",
+      "descripcion": "Transmitiendo el amor por las manualidades y la pintura desde pequeños.",
+      "fecha": "Mayo 2018",
+      "video": "media/album/video-04-20180520.mp4",
+      "imagen": "media/album/video-04-20180520.jpg"
+    },
+    {
+      "id": "album-vid-acuarelas-familia",
+      "tipo": "video",
+      "titulo": "Tarde de acuarelas en familia",
+      "descripcion": "Pepi y Manolo disfrutando de una tarde de colores y pinceles junto a su nieto.",
+      "fecha": "Recuerdo familiar",
+      "video": "media/album/video-01-mov0059.mp4",
+      "imagen": "media/album/video-01-mov0059.jpg"
+    },
+    {
+      "id": "album-vid-acuarelas-manolo",
+      "tipo": "video",
+      "titulo": "Pintando con el abuelo Manolo",
+      "descripcion": "Momentos de calma, acuarelas y risas alrededor de la mesa de casa.",
+      "fecha": "Recuerdo familiar",
+      "video": "media/album/video-02-mov0066.mp4",
+      "imagen": "media/album/video-02-mov0066.jpg"
+    },
+    {
+      "id": "album-vid-cadiz",
+      "tipo": "video",
+      "titulo": "Recuerdo de Cádiz junto al mar",
+      "descripcion": "Pequeño vídeo recuerdo del paseo de Pepi y Manolo por la costa gaditana.",
+      "fecha": "Viaje a Cádiz",
+      "video": "media/album/video-03-movie.mp4",
+      "imagen": "media/album/video-03-movie.jpg"
+    },
+    {
+      "id": "album-foto-pintando-1",
+      "tipo": "foto",
+      "titulo": "Taller de pintura con su nieto",
+      "descripcion": "Pepi enseñando cada pincelada con paciencia e ilusión.",
+      "fecha": "Recuerdo de taller",
+      "imagen": "media/album/06-pintando-con-nieto-1.jpg"
+    },
+    {
+      "id": "album-foto-pintando-2",
+      "tipo": "foto",
+      "titulo": "Pinceladas con cariño",
+      "descripcion": "Dos generaciones compartiendo mesa, pinceles y creatividad.",
+      "fecha": "Recuerdo de taller",
+      "imagen": "media/album/07-pintando-con-nieto-2.jpg"
+    },
+    {
+      "id": "album-foto-cadiz-caleta",
+      "tipo": "foto",
+      "titulo": "Pepi y Manolo en la playa de La Caleta",
+      "descripcion": "Junto al mar en Cádiz, luciendo su chaqueta tejida azul con broche.",
+      "fecha": "Viaje a Cádiz",
+      "imagen": "media/album/01-cadiz-caleta.jpg"
+    },
+    {
+      "id": "album-foto-parque-flores",
+      "tipo": "foto",
+      "titulo": "Entre flores y palmeras",
+      "descripcion": "Paseo de Pepi y Manolo por los jardines del Parque Genovés.",
+      "fecha": "Viaje a Cádiz",
+      "imagen": "media/album/02-parque-flores.jpg"
+    },
+    {
+      "id": "album-foto-cascada",
+      "tipo": "foto",
+      "titulo": "Junto a la cascada del Parque Genovés",
+      "descripcion": "Un alto en el camino frente al estanque y la cascada.",
+      "fecha": "Viaje a Cádiz",
+      "imagen": "media/album/03-parque-cascada.jpg"
+    },
+    {
+      "id": "album-foto-paseo-mar",
+      "tipo": "foto",
+      "titulo": "Paseo mirando al horizonte",
+      "descripcion": "Pepi y Manolo asomados a la balaustrada frente al mar.",
+      "fecha": "Viaje a Cádiz",
+      "imagen": "media/album/04-paseo-mar.jpg"
+    },
+    {
+      "id": "album-foto-graduacion",
+      "tipo": "foto",
+      "titulo": "Orgullo de abuelos en la graduación",
+      "descripcion": "Manolo y Pepi acompañando a su nieto en su día de graduación infantil.",
+      "fecha": "Recuerdo familiar",
+      "imagen": "media/album/08-graduacion-abuelos.jpg"
+    },
+    {
+      "id": "album-foto-familia",
+      "tipo": "foto",
+      "titulo": "Manolo, Pepi y Sergio en familia",
+      "descripcion": "Sonrisas compartidas en un día especial en familia.",
+      "fecha": "Recuerdo familiar",
+      "imagen": "media/album/05-familia-escuela.jpg"
+    }
+  ]
 }

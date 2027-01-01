@@ -36,6 +36,7 @@
   const state = {
     catalog: null,
     activeCategory: "todas",
+    activeAlbumFilter: "todos",
     activeSeriesId: null,
     virgenAnoNuevo: false,
     likes: {},
@@ -636,6 +637,77 @@
     else img.onload = go;
   }
 
+  function renderAlbum() {
+    const all = state.catalog.album || [];
+    const bar = $("#album-filter-bar");
+    const grid = $("#album-grid");
+    if (!bar || !grid) return;
+
+    const fotosCount = all.filter((i) => i.tipo === "foto").length;
+    const videosCount = all.filter((i) => i.tipo === "video").length;
+    const filters = [
+      { id: "todos", label: "Todos", icon: "✨", count: all.length },
+      { id: "foto", label: "Fotos", icon: "📷", count: fotosCount },
+      { id: "video", label: "Vídeos", icon: "🎬", count: videosCount },
+    ];
+
+    bar.innerHTML = filters
+      .map((f) => {
+        const active = state.activeAlbumFilter === f.id;
+        return `
+          <button class="filter-pill ${active ? "is-active" : ""}" type="button" role="tab" aria-selected="${active}" data-album-filter="${f.id}">
+            <span aria-hidden="true">${f.icon}</span>
+            <span>${escapeHTML(f.label)}</span>
+            <span class="pill-count">${f.count}</span>
+          </button>
+        `;
+      })
+      .join("");
+
+    const items = state.activeAlbumFilter === "todos" ? all : all.filter((i) => i.tipo === state.activeAlbumFilter);
+
+    grid.innerHTML = items
+      .map((item, idx) => {
+        const isVideo = item.tipo === "video";
+        const typeLabel = isVideo ? "🎬 Vídeo" : "📷 Foto";
+        return `
+          <article class="work-card">
+            <div class="work-media album-media" data-open-album="${idx}" tabindex="0" role="button" aria-label="Abrir ${escapeHTML(item.titulo)}">
+              <img src="${escapeHTML(item.imagen)}" alt="${escapeHTML(item.titulo)}" loading="lazy" />
+              <span class="type-tag">${typeLabel}</span>
+              ${isVideo ? `<div class="video-badge"><span class="video-play-circle" aria-hidden="true">▶</span></div>` : ""}
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <span>${isVideo ? "Vídeo familiar" : "Álbum fotográfico"}</span>
+                <span>${escapeHTML(item.fecha || "")}</span>
+              </div>
+              <h3>${escapeHTML(item.titulo)}</h3>
+              <p>${escapeHTML(item.descripcion)}</p>
+              <div class="work-footer">
+                <button class="btn-like" type="button" data-like-id="${escapeHTML(item.id)}" aria-label="Me gusta ${escapeHTML(item.titulo)}">
+                  <span class="heart" aria-hidden="true">♡</span>
+                  <span class="like-count">0</span>
+                </button>
+                <div class="work-footer-right">
+                  <button class="btn-chip" type="button" data-share-album="${idx}" title="Compartir por WhatsApp">📲</button>
+                  <button class="btn-chip" type="button" data-open-album="${idx}">${isVideo ? "▶ Ver vídeo" : "🔍 Ver"}</button>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      })
+      .join("");
+
+    refreshAllLikeButtons();
+  }
+
+  function getCurrentVisibleAlbum() {
+    const all = state.catalog?.album || [];
+    return state.activeAlbumFilter === "todos" ? all : all.filter((i) => i.tipo === state.activeAlbumFilter);
+  }
+
   function renderGuestbook() {
     const listEl = $("#guestbook-list");
     const countEl = $("#gb-count");
@@ -875,6 +947,14 @@
       if (btn) selectCategory(btn.getAttribute("data-cat"));
     });
 
+    // Album filter bar clicks
+    $("#album-filter-bar")?.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-album-filter]");
+      if (!btn) return;
+      state.activeAlbumFilter = btn.getAttribute("data-album-filter");
+      renderAlbum();
+    });
+
     // Series tabs clicks
     $("#series-tabs")?.addEventListener("click", (e) => {
       const btn = e.target.closest("[data-series-id]");
@@ -925,6 +1005,34 @@
         const idx = visible.findIndex((o) => o.id === id);
         const slides = visible.map(formatObraSlide);
         openLightbox(slides, idx >= 0 ? idx : 0);
+        return;
+      }
+
+      const openAlbum = e.target.closest("[data-open-album]");
+      if (openAlbum) {
+        const idx = Number(openAlbum.getAttribute("data-open-album"));
+        const visible = getCurrentVisibleAlbum();
+        const slides = visible.map((it) => ({
+          id: it.id,
+          titulo: it.titulo,
+          categoria: it.tipo === "video" ? "Fotos y vídeos · Vídeo" : "Fotos y vídeos · Foto",
+          descripcion: it.descripcion,
+          imagen: it.imagen,
+          video: it.video,
+          tipo: it.tipo,
+        }));
+        openLightbox(slides, idx >= 0 ? idx : 0);
+        return;
+      }
+
+      const shareAlbum = e.target.closest("[data-share-album]");
+      if (shareAlbum) {
+        const idx = Number(shareAlbum.getAttribute("data-share-album"));
+        const it = getCurrentVisibleAlbum()[idx];
+        if (it) {
+          const msg = `Mira «${it.titulo}» en el álbum de La artesanía de Pepi ✨: ${getSiteURL()}#album`;
+          window.open(buildWhatsAppURL(msg), "_blank", "noopener,noreferrer");
+        }
         return;
       }
 
@@ -1020,6 +1128,7 @@
     renderSeries();
     renderTarot();
     renderColoringBook();
+    renderAlbum();
     renderGuestbook();
     setupGuestbookForm();
     setupShareAndQR();
