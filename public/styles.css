@@ -335,20 +335,20 @@ button, input, textarea {
 /* Hero Framed Gallery */
 .hero-gallery {
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 1rem;
-  align-items: stretch;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
 }
 
-.hero-side-stack {
+.hero-craft-trio {
   display: grid;
-  gap: 1rem;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.8rem;
 }
 
 .hero-frame {
   margin: 0;
   background: var(--surface);
-  padding: 0.55rem;
+  padding: 0.5rem;
   border-radius: 14px;
   border: 2px solid var(--gold-light);
   box-shadow: var(--shadow-md);
@@ -371,14 +371,21 @@ button, input, textarea {
   border-radius: 8px;
 }
 
-.hero-frame-main img { min-height: 360px; max-height: 440px; }
-.hero-side-stack .hero-frame img { height: 185px; }
+.hero-frame-family img {
+  aspect-ratio: 16 / 9.4;
+  object-position: center 35%;
+}
+
+.hero-craft-trio .hero-frame img {
+  aspect-ratio: 1 / 1;
+  object-position: center top;
+}
 
 .hero-frame figcaption {
-  padding-top: 0.5rem;
+  padding-top: 0.45rem;
   text-align: center;
   font-family: var(--font-serif);
-  font-size: 0.84rem;
+  font-size: 0.83rem;
   color: var(--ink-soft);
   font-style: italic;
 }
@@ -1752,10 +1759,8 @@ button, input, textarea {
   .main-nav.is-open { display: flex; }
   .main-nav a { text-align: center; padding: 0.7rem; }
   .hero { padding-top: 2rem; }
-  .hero-gallery { grid-template-columns: 1fr; }
-  .hero-side-stack { grid-template-columns: 1fr 1fr; }
-  .hero-frame-main img { min-height: 260px; max-height: 340px; }
-  .hero-side-stack .hero-frame img { height: 150px; }
+  .hero-craft-trio { grid-template-columns: repeat(3, 1fr); gap: 0.55rem; }
+  .hero-frame figcaption { font-size: 0.76rem; }
   .poem-card,
   .share-card,
   .guestbook-form,

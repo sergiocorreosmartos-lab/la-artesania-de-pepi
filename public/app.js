@@ -884,6 +884,24 @@
     });
 
     // Hero frames open lightbox
+    $$("[data-open-family]").forEach((el) => {
+      el.addEventListener("click", () => {
+        openLightbox(
+          [
+            {
+              id: "foto-familia-portada",
+              titulo: "Pepi junto a Manolo y Sergio",
+              categoria: "La artesanía de Pepi",
+              descripcion: "Josefa Fernández Hidalgo (Pepi) junto a su marido Manolo y su hijo Sergio.",
+              imagen: "media/fotos/familia-pepi-manolo-sergio.jpg",
+              tipo: "foto",
+            },
+          ],
+          0
+        );
+      });
+    });
+
     $$("[data-open-id]").forEach((el) => {
       el.addEventListener("click", () => {
         const id = el.getAttribute("data-open-id");
